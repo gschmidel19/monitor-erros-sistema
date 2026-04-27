@@ -1,98 +1,119 @@
-🧠 Monitor de Erros no Sistema
-Dashboard interativo para identificação e priorização de falhas internas — ajudando empresas a antecipar crises e tomar decisões baseadas em dados.
 
-🚀 Visão Geral
+# 📊 Financial & Operational Monitoring Dashboard
 
-O Monitor de Erros no Sistema é um projeto desenvolvido em Python e Plotly Dash, com o objetivo de simular um sistema corporativo de monitoramento de falhas internas.
-A aplicação gera dados sintéticos (via Faker) e apresenta um dashboard visual que mostra:
-Frequência e gravidade dos erros;
-Módulos e áreas mais afetados;
-Evolução diária dos problemas;
-Status de resolução.
-Essa solução serve como protótipo de ferramenta de Business Intelligence (BI) para identificação de riscos operacionais e apoio à tomada de decisão técnica e gerencial.
+An interactive dashboard designed to simulate real-world monitoring of financial transactions and system operations — enabling risk detection and data-driven decision-making.
 
-🎯 Problema e Motivação
+---```markdown id="lqhx8l"
+🇧🇷 Versão em português: [README_pt-br.md](./README_pt-br.md)
 
-Nas empresas modernas, a falta de monitoramento preventivo de erros e falhas internas é uma das maiores causas de:
-Interrupções de serviço;
-Insatisfação de clientes;
-Aumento de custos operacionais;
-Crises reputacionais e de produtividade.
-Normalmente, o problema só é identificado quando o dano já aconteceu.
-O Monitor de Erros no Sistema propõe uma abordagem diferente:
-→ Antecipar e visualizar os padrões de falhas antes que se tornem crises, permitindo que os gestores atuem com base em evidências.
 
-💡 Solução Proposta
+## 🚀 Overview
 
-A solução combina análise de dados simulados com visualização interativa.
-Cada registro representa um erro capturado no sistema, com atributos como:
-Módulo de origem (ex: API, Banco de Dados, Interface);
-Tipo de erro (ex: Timeout, Falha de Autenticação, Conexão Recusada);
-Nível de severidade;
-Status e tempo de resolução.
-Esses dados são transformados em insights acionáveis por meio de um dashboard:
+This project demonstrates how data analytics can be applied to monitor both operational issues and financial performance in a business environment.
 
-🔍 Identifica áreas críticas e gargalos;
-📈 Mostra evolução temporal dos erros;
-🎨 Classifica severidades em níveis (verde, amarelo, laranja, vermelho);
-🧭 Ajuda a priorizar ações de correção com base em impacto.
+It provides:
 
-📊 Impacto e Aplicabilidade
+- Real-time-like monitoring of transactions and system errors  
+- Risk classification and prioritization  
+- KPI tracking for decision-making  
+- Interactive filtering (date range and context)
 
-O projeto tem aplicações reais em áreas como:
-Gestão de TI: detecção de falhas em sistemas e serviços;
-Atendimento ao cliente: identificação de causas de insatisfação;
-Operações: prevenção de crises internas e atrasos;
-Data-Driven Decision Making: apoio para líderes técnicos e gerenciais.
+---
 
-Na prática, o mesmo conceito pode ser usado para:
-Monitoramento de performance de sistemas reais;
-Alertas de anomalias em processos empresariais;
-Dashboards de SLA, churn, satisfação, incidentes, etc.
+## 🎯 Business Problem
 
-⚙️ Estrutura Técnica
+Companies often struggle with:
 
-O projeto é dividido em duas partes principais:
+- Identifying high-risk transactions  
+- Monitoring system failures in real time  
+- Prioritizing issues based on impact  
+- Making fast, data-driven decisions  
 
-Arquivo	Função
-generate_data.py	Gera os dados simulados de erros usando a biblioteca Faker.
-app.py	Cria o dashboard interativo com Plotly Dash e exibe as visualizações.
-data/simulated_errors.csv	Contém os dados simulados para análise.
-requirements.txt	Lista as dependências do projeto.
-README.md	Documentação técnica e estratégica do projeto.
+This dashboard addresses these challenges by transforming raw data into actionable insights.
 
-🧩 Etapas do Projeto
+---
 
-Semana 1 – Planejamento e modelagem do problema
-Definição do objetivo e do público-alvo da ferramenta.
-Escolha das variáveis e estrutura dos dados de erro.
+## 💡 Solution
 
-Semana 2 – Geração e validação de dados sintéticos
-Criação de dataset realista via Faker.
-Validação de consistência e distribuição dos dados.
+The dashboard allows users to switch between:
 
-Semana 3 – Construção do dashboard base
-Criação das primeiras visualizações (barras, pizza, linha).
-Testes de layout e responsividade no Dash.
+### 🔹 Financial Monitoring
+- Transaction volume over time  
+- Risk distribution (Low / Medium / High)  
+- Top revenue-generating categories  
 
-Semana 4 – Métricas e indicadores
-Implementação de métricas de severidade, frequência e resolução.
-Criação de thresholds coloridos (25/50/75/95%).
+### 🔹 Operational Monitoring
+- Error trends over time  
+- Severity distribution  
+- Top modules with most failures  
 
-Semana 5 – Ajustes e insights
-Interpretação dos resultados simulados.
-Inserção de texto analítico e narrativas visuais.
+---
 
-Semana 6 – Documentação e portfólio
-Criação deste README descritivo.
-Preparação para publicação no GitHub.
+## 📊 Key Features
 
-🧠 Conclusão
+- Interactive dashboard built with Dash  
+- KPI cards for quick insights  
+- Date range filtering  
+- Sidebar navigation (BI-style layout)  
+- Ranking analysis (Top 5 categories/modules)  
 
-O Monitor de Erros no Sistema é uma demonstração prática de como a análise de dados pode prevenir crises internas e otimizar decisões empresariais.
-Mais do que um exercício técnico, este projeto mostra o poder de combinar:
+---
 
-Pensamento analítico, Visualização de dados, e Foco em resultados de negócio.
+## 🧩 Project Structure
+monitoring-dashboard/
+│
+├── data/
+│ ├── system_errors.csv
+│ └── financial_transactions.csv
+│
+├── src/
+│ ├── generate_system_data.py
+│ ├── generate_financial_data.py
+│ └── app.py
+│
+├── requirements.txt
+└── README.md
 
-Em um cenário cada vez mais orientado por dados, transformar ruído em informação acionável é o diferencial de quem domina não só a técnica, mas também o contexto.
+---
 
+## ⚙️ Technologies
+
+- Python  
+- Pandas  
+- Plotly  
+- Dash  
+- Faker  
+
+---
+
+## ▶️ How to Run
+
+```bash
+1. pip install -r requirements.txt
+2. python src/generate_system_data.py
+3. python src/generate_financial_data.py
+4. python src/app.py
+
+5. Then open:
+
+http://127.0.0.1:8050/
+
+📈 Business Impact
+
+This project simulates a real analytics tool capable of:
+
+Detecting high-risk transactions
+Identifying operational bottlenecks
+Supporting strategic decision-making
+Prioritizing actions based on data
+
+🔮 Future Improvements
+Real-time data streaming
+Anomaly detection models
+Cloud deployment
+Advanced filters and segmentation
+
+👤 Author
+
+Gabriel Schmidel
+Data Analyst focused on business insights and decision-making.
